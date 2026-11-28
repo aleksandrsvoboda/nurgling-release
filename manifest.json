@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.527",
-  "published": "2026-11-28T18:49:08Z",
-  "gitRev": "a2bbb7db276431c0c859e311d602b0e0ebea6a77",
+  "version": "2.103.528",
+  "published": "2026-11-28T18:56:05Z",
+  "gitRev": "17cd4ad832b1b4b5e04f36d0087c65e281439873",
   "updater": "1.3.0",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.528",
+      "t": "Merge pull request #539 from aleksandrsvoboda/fix/pepper-and-trombone-block"
+    },
     {
       "v": "2.103.527",
       "t": "Merge pull request #538 from aleksandrsvoboda/feat/cheese-rack-display"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.509",
       "t": "Merge pull request #520 from aleksandrsvoboda/feat/multi-login"
-    },
-    {
-      "v": "2.103.508",
-      "t": "Merge pull request #519 from aleksandrsvoboda/feat/squad-milestone-travel"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "dfae125484f6f7adefac5c88e4f4c6c229e0abf2f7973b57f83114152dfaf4e2",
-      "size": 90349077
+      "sha256": "ff0ce5fa89d702eac5d4aac5f97a2a714a001b40632fae068e7d0a31065f7fb7",
+      "size": 90348925
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "74072e55bfd858a56444b41fe650070e54f99c01412fdbe59e51fc92638db89d",
+      "sha256": "cc7091ceb759e4602d87b86cb3ca42d3903c5ad0ee98a339e0f626a11bb35315",
       "size": 28017348
     },
     {
@@ -421,7 +421,7 @@
     },
     {
       "path": "ver",
-      "sha256": "dc3c027ac97f89933ff6d4e913f478a96d37c89b09318bb7b3c251d1f349ac2c",
+      "sha256": "f7b82a8c33aba675dba7ae74fecdfeaa69bb7f8d2634bf66b3fc8be3af18c3d3",
       "size": 4282,
       "apply": "last"
     }
