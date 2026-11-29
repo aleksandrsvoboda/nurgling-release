@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.530",
-  "published": "2026-11-29T02:51:01Z",
-  "gitRev": "1b494a7269355d962c6fdf44abeb7c8e78e0c42f",
+  "version": "2.103.531",
+  "published": "2026-11-29T16:12:06Z",
+  "gitRev": "3c512dce097a2f59c8888bdd85e77d0f458f12f2",
   "updater": "1.3.0",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.531",
+      "t": "Merge pull request #542 from aleksandrsvoboda/fix/mine-level-badge-spot"
+    },
     {
       "v": "2.103.530",
       "t": "Merge pull request #541 from aleksandrsvoboda/fix/mine-level-roads"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.512",
       "t": "Merge pull request #523 from aleksandrsvoboda/feat/commander-phase0"
-    },
-    {
-      "v": "2.103.511",
-      "t": "Merge pull request #522 from aleksandrsvoboda/feat/blood-stern-spice"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "30dbb02039dd104dfefe2e54a1b48a2a4ae8b37568134665e1cb4656c4abc1b0",
-      "size": 90368915
+      "sha256": "f9205b8ef2bc716dc1f9fd14e4555f9ec208f752e2bdb30ecef7578d66cd5253",
+      "size": 90369319
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "9b241b86ea15759d555c0d6b431c262567e0240dc6a48733a39e929b32936b4b",
+      "sha256": "ce3815e39dffd6fbebacdd7308c6de435e859532f0ff3198e2129a71c419b445",
       "size": 28022569
     },
     {
@@ -421,7 +421,7 @@
     },
     {
       "path": "ver",
-      "sha256": "ac7b9e8679368cd034bfb4c296cfb73274395c371953927fbf8d080977ff5e33",
+      "sha256": "b865fa522f7ee9594138d98cb2c883838b3209830981441689e93f3e8a26a7e7",
       "size": 4282,
       "apply": "last"
     }
