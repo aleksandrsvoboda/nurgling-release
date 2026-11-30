@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.535",
-  "published": "2026-11-30T15:12:21Z",
-  "gitRev": "4e67e5832ff4e0276f4bac6ffb6636050c001667",
+  "version": "2.103.536",
+  "published": "2026-11-30T16:20:57Z",
+  "gitRev": "5430b5e279be69f84fab132cfef6ee42ea82fe1d",
   "updater": "1.3.0",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.536",
+      "t": "Merge pull request #547 from aleksandrsvoboda/fix/chest-lid-shade"
+    },
     {
       "v": "2.103.535",
       "t": "Merge pull request #546 from aleksandrsvoboda/feat/glimmer-marks"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.517",
       "t": "Merge pull request #529 from aleksandrsvoboda/fix/charsel-tab-row-jump"
-    },
-    {
-      "v": "2.103.516",
-      "t": "Merge pull request #528 from aleksandrsvoboda/feat/lantern-stand-lighting"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "f75d63a20e0759a79010aced0d9b8377ce2d42cdf16e5a7aa6032561fef9ad22",
-      "size": 90425986
+      "sha256": "f954f02674915c64ebd0cd56b991fd96b508accc5a4c2e2d98b922e4d2e698ce",
+      "size": 90426150
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "5fbf73a0d7008cd141a21a6d8596c3b96b911185a40f1c2827c7ac691a8ee32e",
+      "sha256": "6eaac3659c119f2c57b959ed9bad800d26ae7963fc8c1d4fb0e1d2896d729b13",
       "size": 28125417
     },
     {
@@ -421,7 +421,7 @@
     },
     {
       "path": "ver",
-      "sha256": "046473f16b7db3dfee4cb99383b92bd90546dfc7d23435166098c6c1574c89ae",
+      "sha256": "44363819e387b9a9aa2b8dede18755715276b5aab49359f0ca1538bc7bc4de77",
       "size": 4282,
       "apply": "last"
     }
