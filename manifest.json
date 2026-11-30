@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.531",
-  "published": "2026-11-29T16:12:06Z",
-  "gitRev": "3c512dce097a2f59c8888bdd85e77d0f458f12f2",
+  "version": "2.103.532",
+  "published": "2026-11-30T02:28:59Z",
+  "gitRev": "712574d9d47a5311585eb460b88d02ebf257d920",
   "updater": "1.3.0",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.532",
+      "t": "Merge pull request #543 from aleksandrsvoboda/feat/level-overlay"
+    },
     {
       "v": "2.103.531",
       "t": "Merge pull request #542 from aleksandrsvoboda/fix/mine-level-badge-spot"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.513",
       "t": "Merge pull request #524 from aleksandrsvoboda/feat/colony-phase0"
-    },
-    {
-      "v": "2.103.512",
-      "t": "Merge pull request #523 from aleksandrsvoboda/feat/commander-phase0"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "f9205b8ef2bc716dc1f9fd14e4555f9ec208f752e2bdb30ecef7578d66cd5253",
-      "size": 90369319
+      "sha256": "2701ff55e41ba1ac5aeb1f49b56a1576985e4c4830469424279d186bd6cc1db1",
+      "size": 90394430
     },
     {
       "path": "haven-config.properties",
@@ -341,8 +341,8 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "ce3815e39dffd6fbebacdd7308c6de435e859532f0ff3198e2129a71c419b445",
-      "size": 28022569
+      "sha256": "72b85d1c460fe65ef396ec18406b7beb2e4379e7e98024f59a0ea586217503da",
+      "size": 28031251
     },
     {
       "path": "nurgling-updater.jar",
@@ -421,7 +421,7 @@
     },
     {
       "path": "ver",
-      "sha256": "b865fa522f7ee9594138d98cb2c883838b3209830981441689e93f3e8a26a7e7",
+      "sha256": "29ffb2d90435f4e5719da5a631297112454878e4078a0f8ca5a0b252f5781e13",
       "size": 4282,
       "apply": "last"
     }
