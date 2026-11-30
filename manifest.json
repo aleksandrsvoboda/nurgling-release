@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.536",
-  "published": "2026-11-30T16:20:57Z",
-  "gitRev": "5430b5e279be69f84fab132cfef6ee42ea82fe1d",
+  "version": "2.103.537",
+  "published": "2026-11-30T17:15:44Z",
+  "gitRev": "adab0fddda6dc3c15f724e6076aa84870fa1c21e",
   "updater": "1.3.0",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.537",
+      "t": "Merge pull request #548 from aleksandrsvoboda/fix/leaf-ore-direvein-swap"
+    },
     {
       "v": "2.103.536",
       "t": "Merge pull request #547 from aleksandrsvoboda/fix/chest-lid-shade"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.518",
       "t": "Merge pull request #530 from aleksandrsvoboda/fix/pathfinder-pocket-start"
-    },
-    {
-      "v": "2.103.517",
-      "t": "Merge pull request #529 from aleksandrsvoboda/fix/charsel-tab-row-jump"
     }
   ],
   "launch": {
@@ -233,7 +233,7 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "f954f02674915c64ebd0cd56b991fd96b508accc5a4c2e2d98b922e4d2e698ce",
+      "sha256": "feea9b89f61ed83d2e466c7065fa497eb32b6854b4198098fa73172335b784f9",
       "size": 90426150
     },
     {
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "6eaac3659c119f2c57b959ed9bad800d26ae7963fc8c1d4fb0e1d2896d729b13",
+      "sha256": "5d51f09263d13c718688f3450780d6357a68b41a271c6bc0ae69221ddd247a7e",
       "size": 28125417
     },
     {
@@ -421,7 +421,7 @@
     },
     {
       "path": "ver",
-      "sha256": "44363819e387b9a9aa2b8dede18755715276b5aab49359f0ca1538bc7bc4de77",
+      "sha256": "e9d299256db76f07b93520a71bb3d6f138fa449d39e2627e5f8dcfc044e2a380",
       "size": 4282,
       "apply": "last"
     }
