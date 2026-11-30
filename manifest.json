@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.534",
-  "published": "2026-11-30T14:29:09Z",
-  "gitRev": "f35f9e235b40bc4eefb2be2b649a3307110b2c49",
+  "version": "2.103.535",
+  "published": "2026-11-30T15:12:21Z",
+  "gitRev": "4e67e5832ff4e0276f4bac6ffb6636050c001667",
   "updater": "1.3.0",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.535",
+      "t": "Merge pull request #546 from aleksandrsvoboda/feat/glimmer-marks"
+    },
     {
       "v": "2.103.534",
       "t": "Merge pull request #545 from aleksandrsvoboda/feat/map-popout"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.516",
       "t": "Merge pull request #528 from aleksandrsvoboda/feat/lantern-stand-lighting"
-    },
-    {
-      "v": "2.103.515",
-      "t": "Merge pull request #526 from aleksandrsvoboda/fix/background-session-placing"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "e24053f36ce8c8138b19fad7164ccfe34dadc4aa4faa565281912d9283646044",
-      "size": 90420469
+      "sha256": "f75d63a20e0759a79010aced0d9b8377ce2d42cdf16e5a7aa6032561fef9ad22",
+      "size": 90425986
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "7a66ea6da580da378af64acd3767304be6a0a7b493922fe6a1fd2aa8ca8f3066",
+      "sha256": "5fbf73a0d7008cd141a21a6d8596c3b96b911185a40f1c2827c7ac691a8ee32e",
       "size": 28125417
     },
     {
@@ -421,7 +421,7 @@
     },
     {
       "path": "ver",
-      "sha256": "82b3541b8fcb5f7fd20095770c4e2aa3bd541f3f842ecaf395025a5f77da814f",
+      "sha256": "046473f16b7db3dfee4cb99383b92bd90546dfc7d23435166098c6c1574c89ae",
       "size": 4282,
       "apply": "last"
     }
