@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.537",
-  "published": "2026-11-30T17:15:44Z",
-  "gitRev": "adab0fddda6dc3c15f724e6076aa84870fa1c21e",
+  "version": "2.103.538",
+  "published": "2026-11-30T21:17:45Z",
+  "gitRev": "ca85d9dbcca794b29362e08ec802066e09a3002a",
   "updater": "1.3.0",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.538",
+      "t": "Merge pull request #549 from aleksandrsvoboda/feat/cheese-rack-clock"
+    },
     {
       "v": "2.103.537",
       "t": "Merge pull request #548 from aleksandrsvoboda/fix/leaf-ore-direvein-swap"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.519",
       "t": "Merge pull request #531 from aleksandrsvoboda/feat/autocraft-mixed-inputs"
-    },
-    {
-      "v": "2.103.518",
-      "t": "Merge pull request #530 from aleksandrsvoboda/fix/pathfinder-pocket-start"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "feea9b89f61ed83d2e466c7065fa497eb32b6854b4198098fa73172335b784f9",
-      "size": 90426150
+      "sha256": "9906720a4fb7e04ae8c78c5084847cfd10b13894ae704b429eef280338eee813",
+      "size": 90426705
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "5d51f09263d13c718688f3450780d6357a68b41a271c6bc0ae69221ddd247a7e",
+      "sha256": "80532ccc79b7c83f1598b0d4685aa6edf909130947e4ac7679959004b6ba19cb",
       "size": 28125417
     },
     {
@@ -421,7 +421,7 @@
     },
     {
       "path": "ver",
-      "sha256": "e9d299256db76f07b93520a71bb3d6f138fa449d39e2627e5f8dcfc044e2a380",
+      "sha256": "0f7e41e2066fb456c1240d4553e07e81b3137595ff6c7cd985682584f270e42a",
       "size": 4282,
       "apply": "last"
     }
