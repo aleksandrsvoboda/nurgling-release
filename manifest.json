@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.533",
-  "published": "2026-11-30T04:50:14Z",
-  "gitRev": "1191e33a6478ae2ac69ebb7e9538d0902343a384",
+  "version": "2.103.534",
+  "published": "2026-11-30T14:29:09Z",
+  "gitRev": "f35f9e235b40bc4eefb2be2b649a3307110b2c49",
   "updater": "1.3.0",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.534",
+      "t": "Merge pull request #545 from aleksandrsvoboda/feat/map-popout"
+    },
     {
       "v": "2.103.533",
       "t": "Merge pull request #544 from aleksandrsvoboda/feat/largechest-fullness"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.515",
       "t": "Merge pull request #526 from aleksandrsvoboda/fix/background-session-placing"
-    },
-    {
-      "v": "2.103.514",
-      "t": "Merge pull request #525 from aleksandrsvoboda/chore/remove-colony"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "ab5f7fd0b5cc2f8ff2697909e09e280a49a08cbe4ab6a0c6116daa906c92504c",
-      "size": 90394774
+      "sha256": "e24053f36ce8c8138b19fad7164ccfe34dadc4aa4faa565281912d9283646044",
+      "size": 90420469
     },
     {
       "path": "haven-config.properties",
@@ -341,8 +341,8 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "51581235874f34cb1f47fa807ddf8032f303c1fe23a25c599b1bd096ee8f04c2",
-      "size": 28119417
+      "sha256": "7a66ea6da580da378af64acd3767304be6a0a7b493922fe6a1fd2aa8ca8f3066",
+      "size": 28125417
     },
     {
       "path": "nurgling-updater.jar",
@@ -421,7 +421,7 @@
     },
     {
       "path": "ver",
-      "sha256": "fb3aefd1189a186509d3b1a5ec3302eaea8d2dc674fd677fc1bb7f6f88605b4f",
+      "sha256": "82b3541b8fcb5f7fd20095770c4e2aa3bd541f3f842ecaf395025a5f77da814f",
       "size": 4282,
       "apply": "last"
     }
