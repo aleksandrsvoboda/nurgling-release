@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.539",
-  "published": "2026-12-01T15:52:37Z",
-  "gitRev": "5a47f530055edadd09d42a79b8d352b80786ad53",
-  "updater": "1.3.0",
+  "version": "2.103.540",
+  "published": "2026-12-01T18:02:52Z",
+  "gitRev": "62e185f57fb3d83394383cde9f7f2efb764437e7",
+  "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.540",
+      "t": "Merge pull request #551 from aleksandrsvoboda/feat/steam-workshop"
+    },
     {
       "v": "2.103.539",
       "t": "Merge pull request #550 from aleksandrsvoboda/feat/make-wound-counts"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.521",
       "t": "Merge pull request #527 from aleksandrsvoboda/fix/inspect-hover-offset"
-    },
-    {
-      "v": "2.103.520",
-      "t": "Merge pull request #532 from aleksandrsvoboda/fix/ctrl-snap-offcentre-footprint"
     }
   ],
   "launch": {
@@ -233,7 +233,7 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "b1233bbf18b552f71cdba24422d49bce37ba2e9bb7b81c64b597dd241b871c2f",
+      "sha256": "098446d98bbbd5ab78caf8a8e321cc2f1600666ee71b13f79d97de078c7c171b",
       "size": 90436036
     },
     {
@@ -341,13 +341,13 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "32a2432daa9b89e09f97635a72855a81c5c6a042a353507f05f151514635d12e",
+      "sha256": "1924a41d6e59ee8f3030747e1bfd74e815a346b0a61f080f374150e20b72efd0",
       "size": 28125417
     },
     {
       "path": "nurgling-updater.jar",
-      "sha256": "7fef9a4879ea7f8f8d7063f29356cf5327af0f0184d7c2d103ccf5e81026985b",
-      "size": 11501,
+      "sha256": "9f81c52bfbb04608b9d7b76c2696f5c77388f29f4437dc3a56ecc99578d32c5b",
+      "size": 13492,
       "apply": "deferred"
     },
     {
@@ -398,8 +398,8 @@
     },
     {
       "path": "updater/core.jar",
-      "sha256": "baa155f5a1d5df9ff3a589ea100cc5a1d8e31858cdafc70480affed05e110c5c",
-      "size": 2293896,
+      "sha256": "7566d8c10faec992aa0315689dc3736d3b7f347527d6ce1aea899698da73bab8",
+      "size": 2358502,
       "apply": "deferred"
     },
     {
@@ -421,7 +421,7 @@
     },
     {
       "path": "ver",
-      "sha256": "879ef54387e43598b9b0cdcc368ec827272369ff843168a2f62683547a2b21a3",
+      "sha256": "8a978755e593781d2cc2c0f3541f5e73f73d5ffd2b62ede001c4e82cecbbe10a",
       "size": 4282,
       "apply": "last"
     }
