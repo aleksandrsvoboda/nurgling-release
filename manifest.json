@@ -1,90 +1,90 @@
 {
   "schema": 1,
-  "version": "2.103.542",
-  "published": "2026-12-01T18:29:11Z",
-  "gitRev": "b8f7af8d77b758b92cb36e2e0c69cbf8e5402fb6",
+  "version": "2.103.543",
+  "published": "2026-12-01T18:42:17Z",
+  "gitRev": "87a6817e3b2980bdc0db52d098bb721e6e7d0b9f",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
     {
+      "v": "2.103.543",
+      "t": "What's new: show pull request titles instead of merge lines"
+    },
+    {
       "v": "2.103.542",
-      "t": "Merge pull request #553 from aleksandrsvoboda/fix/steam-login-screen"
+      "t": "Steam login: ship steamworks + Nurgling login screen in Steam mode"
     },
     {
       "v": "2.103.541",
-      "t": "Merge pull request #552 from aleksandrsvoboda/fix/steam-upload-note"
+      "t": "Steam Workshop: item id + don't crash without a change note"
     },
     {
       "v": "2.103.540",
-      "t": "Merge pull request #551 from aleksandrsvoboda/feat/steam-workshop"
+      "t": "Steam Workshop item: Nurgling by imbecil"
     },
     {
       "v": "2.103.539",
-      "t": "Merge pull request #550 from aleksandrsvoboda/feat/make-wound-counts"
+      "t": "Make window and wounds: show what you carry and what is stored"
     },
     {
       "v": "2.103.538",
-      "t": "Merge pull request #549 from aleksandrsvoboda/feat/cheese-rack-clock"
+      "t": "Cheese racks: count down by the clock, keep tray times across restarts"
     },
     {
       "v": "2.103.537",
-      "t": "Merge pull request #548 from aleksandrsvoboda/fix/leaf-ore-direvein-swap"
+      "t": "Terrain search: Leaf Ore and Direvein highlighted each other"
     },
     {
       "v": "2.103.536",
-      "t": "Merge pull request #547 from aleksandrsvoboda/fix/chest-lid-shade"
+      "t": "Chest: tint the box and lid the same shade"
     },
     {
       "v": "2.103.535",
-      "t": "Merge pull request #546 from aleksandrsvoboda/feat/glimmer-marks"
+      "t": "Mining: mark glimmers in the vein on the map"
     },
     {
       "v": "2.103.534",
-      "t": "Merge pull request #545 from aleksandrsvoboda/feat/map-popout"
+      "t": "Map: pop the big map out into its own window"
     },
     {
       "v": "2.103.533",
-      "t": "Merge pull request #544 from aleksandrsvoboda/feat/largechest-fullness"
+      "t": "Large chest: colour by fullness like wooden chests"
     },
     {
       "v": "2.103.532",
-      "t": "Merge pull request #543 from aleksandrsvoboda/feat/level-overlay"
+      "t": "Map: overlay other levels on the big map"
     },
     {
       "v": "2.103.531",
-      "t": "Merge pull request #542 from aleksandrsvoboda/fix/mine-level-badge-spot"
+      "t": "Mine level: move the badge to the top right of the minimap"
     },
     {
       "v": "2.103.530",
-      "t": "Merge pull request #541 from aleksandrsvoboda/fix/mine-level-roads"
+      "t": "Mine level: keep the level across road travel, and a minimap toggle"
     },
     {
       "v": "2.103.529",
-      "t": "Merge pull request #540 from aleksandrsvoboda/feat/mine-level"
+      "t": "Show the mine level on the minimap"
     },
     {
       "v": "2.103.528",
-      "t": "Merge pull request #539 from aleksandrsvoboda/fix/pepper-and-trombone-block"
+      "t": "Fix Black Pepper icon and count Trombone Chantrelle block as a mushroom"
     },
     {
       "v": "2.103.527",
-      "t": "Merge pull request #538 from aleksandrsvoboda/feat/cheese-rack-display"
+      "t": "Cheese racks: show tray tiers and which trays are done"
     },
     {
       "v": "2.103.526",
-      "t": "Merge pull request #537 from aleksandrsvoboda/feat/charsel-idle-pose"
+      "t": "Character select: always show the avatar standing idle"
     },
     {
       "v": "2.103.525",
-      "t": "Merge pull request #536 from aleksandrsvoboda/fix/lift-retry"
+      "t": "Lifting: time limit, one retry, then move on"
     },
     {
       "v": "2.103.524",
-      "t": "Merge pull request #535 from aleksandrsvoboda/feat/horse-riding"
-    },
-    {
-      "v": "2.103.523",
-      "t": "Merge pull request #534 from aleksandrsvoboda/fix/cart-hauling-multiple-trips"
+      "t": "Horseback mode: plan and act for a ridden horse"
     }
   ],
   "launch": {
@@ -233,7 +233,7 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "e200daed37a305c656802554c5fe90a5c23378f97013e012e4b7a3e5a9bae5e0",
+      "sha256": "02d381b5cd51b92fd6aea138ec24dadd3f00b861a7464b73a24c921828f0bd20",
       "size": 90436519
     },
     {
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "e44a27d748ef5803adb8689e5e5b3c57f0644e7a5b52c3dc8a9b914ad1669aba",
+      "sha256": "f6a8a7742140c9d2190b66790428b3ed1db2ecd0ca53d2c51ff3a067920b0c1c",
       "size": 28125417
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "706375347c502b28d14f1440c0f4465572336ae943f785acbd8ac53f19e97fc4",
+      "sha256": "9cd668d93560448663b80d04d6a97c28d0297864eac4e9746161be8907cd533b",
       "size": 4780,
       "apply": "last"
     }
