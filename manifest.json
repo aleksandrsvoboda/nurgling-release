@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.541",
-  "published": "2026-12-01T18:22:49Z",
-  "gitRev": "c9c32c54cb5a40f1dd597e6c69ffd410e2f21980",
+  "version": "2.103.542",
+  "published": "2026-12-01T18:29:11Z",
+  "gitRev": "b8f7af8d77b758b92cb36e2e0c69cbf8e5402fb6",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.542",
+      "t": "Merge pull request #553 from aleksandrsvoboda/fix/steam-login-screen"
+    },
     {
       "v": "2.103.541",
       "t": "Merge pull request #552 from aleksandrsvoboda/fix/steam-upload-note"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.523",
       "t": "Merge pull request #534 from aleksandrsvoboda/fix/cart-hauling-multiple-trips"
-    },
-    {
-      "v": "2.103.522",
-      "t": "Merge pull request #533 from aleksandrsvoboda/feat/cart-hauling"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "30cd83c29513d03d58e0371646fa69b293244192dea7579fc8bdb6926f31f6cc",
-      "size": 90436036
+      "sha256": "e200daed37a305c656802554c5fe90a5c23378f97013e012e4b7a3e5a9bae5e0",
+      "size": 90436519
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "29b830de13bc34304401959ff41cecc34acaadd1e04b8e3e5131242c4acbfce2",
+      "sha256": "e44a27d748ef5803adb8689e5e5b3c57f0644e7a5b52c3dc8a9b914ad1669aba",
       "size": 28125417
     },
     {
@@ -397,6 +397,35 @@
       "size": 14317659
     },
     {
+      "path": "steamworks4j-natives-linux-amd64.jar",
+      "sha256": "d4543bc8fd39b563d33bf208125a0750e0fe773a382615efd4ec6e4dddf33122",
+      "size": 200609,
+      "os": ["linux"]
+    },
+    {
+      "path": "steamworks4j-natives-macosx-universal.jar",
+      "sha256": "8d3c2dfc8a63c7f9ff06f535b118e4a76028e8a9e130289d309fcce00d08ec1a",
+      "size": 324475,
+      "os": ["macos"]
+    },
+    {
+      "path": "steamworks4j-natives-windows-amd64.jar",
+      "sha256": "23fc953b31d12fad7929167205f0ac7d59483f16124a2cc4e21c42762905095d",
+      "size": 256155,
+      "os": ["windows"]
+    },
+    {
+      "path": "steamworks4j-natives-windows-i586.jar",
+      "sha256": "5fa4d33304930a833c3a02264792292a24d78af0b48337a85450ca4b410b7f70",
+      "size": 222686,
+      "os": ["windows"]
+    },
+    {
+      "path": "steamworks4j.jar",
+      "sha256": "07f85423b83a05d941e655522bcfaecfd9eaaee39edc87f2a930d3ae6fb21ec1",
+      "size": 175329
+    },
+    {
       "path": "updater/core.jar",
       "sha256": "7566d8c10faec992aa0315689dc3736d3b7f347527d6ce1aea899698da73bab8",
       "size": 2358502,
@@ -421,8 +450,8 @@
     },
     {
       "path": "ver",
-      "sha256": "9d87b9040c65cf354a622d4dd42f3674b6ad4a90e1606e918f3294ad1a54b318",
-      "size": 4282,
+      "sha256": "706375347c502b28d14f1440c0f4465572336ae943f785acbd8ac53f19e97fc4",
+      "size": 4780,
       "apply": "last"
     }
   ],
