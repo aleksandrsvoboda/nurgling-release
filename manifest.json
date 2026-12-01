@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.540",
-  "published": "2026-12-01T18:02:52Z",
-  "gitRev": "62e185f57fb3d83394383cde9f7f2efb764437e7",
+  "version": "2.103.541",
+  "published": "2026-12-01T18:22:49Z",
+  "gitRev": "c9c32c54cb5a40f1dd597e6c69ffd410e2f21980",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.541",
+      "t": "Merge pull request #552 from aleksandrsvoboda/fix/steam-upload-note"
+    },
     {
       "v": "2.103.540",
       "t": "Merge pull request #551 from aleksandrsvoboda/feat/steam-workshop"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.522",
       "t": "Merge pull request #533 from aleksandrsvoboda/feat/cart-hauling"
-    },
-    {
-      "v": "2.103.521",
-      "t": "Merge pull request #527 from aleksandrsvoboda/fix/inspect-hover-offset"
     }
   ],
   "launch": {
@@ -233,7 +233,7 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "098446d98bbbd5ab78caf8a8e321cc2f1600666ee71b13f79d97de078c7c171b",
+      "sha256": "30cd83c29513d03d58e0371646fa69b293244192dea7579fc8bdb6926f31f6cc",
       "size": 90436036
     },
     {
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "1924a41d6e59ee8f3030747e1bfd74e815a346b0a61f080f374150e20b72efd0",
+      "sha256": "29b830de13bc34304401959ff41cecc34acaadd1e04b8e3e5131242c4acbfce2",
       "size": 28125417
     },
     {
@@ -421,7 +421,7 @@
     },
     {
       "path": "ver",
-      "sha256": "8a978755e593781d2cc2c0f3541f5e73f73d5ffd2b62ede001c4e82cecbbe10a",
+      "sha256": "9d87b9040c65cf354a622d4dd42f3674b6ad4a90e1606e918f3294ad1a54b318",
       "size": 4282,
       "apply": "last"
     }
