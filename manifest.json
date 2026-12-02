@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.549",
-  "published": "2026-12-02T21:05:28Z",
-  "gitRev": "7805116ec546fb7f1e9e77f00ce4cec579fa0f63",
+  "version": "2.103.550",
+  "published": "2026-12-02T22:14:54Z",
+  "gitRev": "221ba1b849df637047636adb07cf02c8ffb9a0c0",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.550",
+      "t": "Storage: record the best quality ever seen per item (schema 16)"
+    },
     {
       "v": "2.103.549",
       "t": "Storage: Tools category; saved layouts get tabs for new categories"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.531",
       "t": "Mine level: move the badge to the top right of the minimap"
-    },
-    {
-      "v": "2.103.530",
-      "t": "Mine level: keep the level across road travel, and a minimap toggle"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "cfc88f73c32ef0720e5f9346f2baf2668845c85d3d6c3e944c93a3b40e519a39",
-      "size": 90544447
+      "sha256": "ad7d5ad544985b8b5cb5fe342d8b5fbbc2e1ef54da8a4b7486718d8187b6deb3",
+      "size": 90571789
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "cabc528bda2a49a5285768e1391390c9eef0fbed3eb6574a4ffeb36cdd7e2dae",
+      "sha256": "7bc53096c2072c49509f2be71b135eac0aefd23fa1c01556339c25b02e927dc6",
       "size": 28126477
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "21288f9452d866810799b6b52108f0da24f94ea6368768ff94e198b8cd921de2",
+      "sha256": "312850c3ede997773bf630ba5c7776f2f996127d59d8ff7d7fcba39b6d9764d9",
       "size": 4780,
       "apply": "last"
     }
