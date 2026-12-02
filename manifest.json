@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.548",
-  "published": "2026-12-02T20:46:12Z",
-  "gitRev": "4b7a37ce5743aaa20ea68effc1b95b87bed6b5a1",
+  "version": "2.103.549",
+  "published": "2026-12-02T21:05:28Z",
+  "gitRev": "7805116ec546fb7f1e9e77f00ce4cec579fa0f63",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.549",
+      "t": "Storage: Tools category; saved layouts get tabs for new categories"
+    },
     {
       "v": "2.103.548",
       "t": "Free Inventory: Trash storage for items no area takes"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.530",
       "t": "Mine level: keep the level across road travel, and a minimap toggle"
-    },
-    {
-      "v": "2.103.529",
-      "t": "Show the mine level on the minimap"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "d401e5b2c239fec36470afdf8fcc981913d7caad82ef18c254804eadc41800d8",
-      "size": 90543619
+      "sha256": "cfc88f73c32ef0720e5f9346f2baf2668845c85d3d6c3e944c93a3b40e519a39",
+      "size": 90544447
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "1d89a35f43030bd338eeb89e12bd25a64644e37e252c3f5e42f0faf775cbe9cb",
+      "sha256": "cabc528bda2a49a5285768e1391390c9eef0fbed3eb6574a4ffeb36cdd7e2dae",
       "size": 28126477
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "087926d2fd4cf0087228b5725332483a56e49e23d9c622d9db49fb560a4a7ef0",
+      "sha256": "21288f9452d866810799b6b52108f0da24f94ea6368768ff94e198b8cd921de2",
       "size": 4780,
       "apply": "last"
     }
