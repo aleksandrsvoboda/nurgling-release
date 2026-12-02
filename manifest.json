@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.545",
-  "published": "2026-12-02T01:12:23Z",
-  "gitRev": "67f3b034702d01be9169367df2992dda513bad67",
+  "version": "2.103.546",
+  "published": "2026-12-02T18:27:54Z",
+  "gitRev": "f532b451101f9c04cf2991e7eb3fe798f56c326c",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.546",
+      "t": "Walls and fences in the Base planner and Blueprint Builder; planner save fixes; Destroyer fixes"
+    },
     {
       "v": "2.103.545",
       "t": "Quest status on quest giver map markers"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.527",
       "t": "Cheese racks: show tray tiers and which trays are done"
-    },
-    {
-      "v": "2.103.526",
-      "t": "Character select: always show the avatar standing idle"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "383c873b7ea59f543a0e520554dde3cd30840d036397f64689bedde90e405192",
-      "size": 90449815
+      "sha256": "2a55a751b0a288084c2d1557e6de52ea4371985adc72ea3a05ba1c25c0e196d0",
+      "size": 90529026
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "00bae9777769f0429d7e7eb597866c22d3c96df55e20937a5e1f743c3a61ebd0",
+      "sha256": "9c875cacaed73d59fa408ba9a91459a50d921c9af4a768f581e66404a8177f98",
       "size": 28125417
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "1837e8200ebe6785f4b9132ab968ba320812b40781f0db08dbfaa8ac497503b7",
+      "sha256": "d79d9cc6997f350ebe387cebf68185ce39b8a93f11aa920436d446d19f3af0c3",
       "size": 4780,
       "apply": "last"
     }
