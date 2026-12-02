@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.544",
-  "published": "2026-12-02T00:34:00Z",
-  "gitRev": "9e1a366cf8dd65241500b9f41c9f3354f3a8c0ea",
+  "version": "2.103.545",
+  "published": "2026-12-02T01:12:23Z",
+  "gitRev": "67f3b034702d01be9169367df2992dda513bad67",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.545",
+      "t": "Quest status on quest giver map markers"
+    },
     {
       "v": "2.103.544",
       "t": "Steam Workshop preview: new art"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.526",
       "t": "Character select: always show the avatar standing idle"
-    },
-    {
-      "v": "2.103.525",
-      "t": "Lifting: time limit, one retry, then move on"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "f8cadfb97821219ca13804edeb267f791ecb25a9e4fc82411af8d2a28b120759",
-      "size": 90436519
+      "sha256": "383c873b7ea59f543a0e520554dde3cd30840d036397f64689bedde90e405192",
+      "size": 90449815
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "27fe1d0cd33c147616186221a4e362c8928900b86aad03f59516c0e39f21c617",
+      "sha256": "00bae9777769f0429d7e7eb597866c22d3c96df55e20937a5e1f743c3a61ebd0",
       "size": 28125417
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "dfb427b39cdf5cdad458684c0765df9050c5e7791d30e1cd7a9d348a6a4700cb",
+      "sha256": "1837e8200ebe6785f4b9132ab968ba320812b40781f0db08dbfaa8ac497503b7",
       "size": 4780,
       "apply": "last"
     }
