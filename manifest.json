@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.550",
-  "published": "2026-12-02T22:14:54Z",
-  "gitRev": "221ba1b849df637047636adb07cf02c8ffb9a0c0",
+  "version": "2.103.551",
+  "published": "2026-12-02T22:58:38Z",
+  "gitRev": "324ebdd8ee307ecdbf60a8ff889cded01c6aaf2e",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.551",
+      "t": "Storage: record inspected crafting station quality; Structures tab (schema 17)"
+    },
     {
       "v": "2.103.550",
       "t": "Storage: record the best quality ever seen per item (schema 16)"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.532",
       "t": "Map: overlay other levels on the big map"
-    },
-    {
-      "v": "2.103.531",
-      "t": "Mine level: move the badge to the top right of the minimap"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "ad7d5ad544985b8b5cb5fe342d8b5fbbc2e1ef54da8a4b7486718d8187b6deb3",
-      "size": 90571789
+      "sha256": "d5203bf17cde6959b0fb4c80465070862be6c6f6d9083dc03313d2e54c7b2eac",
+      "size": 90592613
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "7bc53096c2072c49509f2be71b135eac0aefd23fa1c01556339c25b02e927dc6",
+      "sha256": "cfd0f37c46da7815dbbc48e8e431a8c13cb993ff929663995c003c7b009f6500",
       "size": 28126477
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "312850c3ede997773bf630ba5c7776f2f996127d59d8ff7d7fcba39b6d9764d9",
+      "sha256": "4d60d7177b75fbec34e23df1b466774930c26890994c681c9667bac9a2fe6672",
       "size": 4780,
       "apply": "last"
     }
