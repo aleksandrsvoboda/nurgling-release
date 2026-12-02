@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.546",
-  "published": "2026-12-02T18:27:54Z",
-  "gitRev": "f532b451101f9c04cf2991e7eb3fe798f56c326c",
+  "version": "2.103.547",
+  "published": "2026-12-02T19:16:46Z",
+  "gitRev": "23df2d23cd36651f108667048d10f04af1e884b2",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.547",
+      "t": "Storage index: record items carried by characters"
+    },
     {
       "v": "2.103.546",
       "t": "Walls and fences in the Base planner and Blueprint Builder; planner save fixes; Destroyer fixes"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.528",
       "t": "Fix Black Pepper icon and count Trombone Chantrelle block as a mushroom"
-    },
-    {
-      "v": "2.103.527",
-      "t": "Cheese racks: show tray tiers and which trays are done"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "2a55a751b0a288084c2d1557e6de52ea4371985adc72ea3a05ba1c25c0e196d0",
-      "size": 90529026
+      "sha256": "27cefdac0b99d553f30e7b0d2fa8878e8c9ce58bb707b7cb2a0574b3095f5b19",
+      "size": 90538881
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "9c875cacaed73d59fa408ba9a91459a50d921c9af4a768f581e66404a8177f98",
+      "sha256": "6541b0bd3db762c69ae2497fd9557eb9e441443915ab41f18310b4084e4e8e3e",
       "size": 28125417
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "d79d9cc6997f350ebe387cebf68185ce39b8a93f11aa920436d446d19f3af0c3",
+      "sha256": "6057c0f213b837658ad4190461cc0079f99045eb82031b96c8ccc8cd127a6e71",
       "size": 4780,
       "apply": "last"
     }
