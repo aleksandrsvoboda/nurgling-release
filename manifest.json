@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.543",
-  "published": "2026-12-01T18:42:17Z",
-  "gitRev": "87a6817e3b2980bdc0db52d098bb721e6e7d0b9f",
+  "version": "2.103.544",
+  "published": "2026-12-02T00:34:00Z",
+  "gitRev": "9e1a366cf8dd65241500b9f41c9f3354f3a8c0ea",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.544",
+      "t": "Steam Workshop preview: new art"
+    },
     {
       "v": "2.103.543",
       "t": "What's new: show pull request titles instead of merge lines"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.525",
       "t": "Lifting: time limit, one retry, then move on"
-    },
-    {
-      "v": "2.103.524",
-      "t": "Horseback mode: plan and act for a ridden horse"
     }
   ],
   "launch": {
@@ -233,7 +233,7 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "02d381b5cd51b92fd6aea138ec24dadd3f00b861a7464b73a24c921828f0bd20",
+      "sha256": "f8cadfb97821219ca13804edeb267f791ecb25a9e4fc82411af8d2a28b120759",
       "size": 90436519
     },
     {
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "f6a8a7742140c9d2190b66790428b3ed1db2ecd0ca53d2c51ff3a067920b0c1c",
+      "sha256": "27fe1d0cd33c147616186221a4e362c8928900b86aad03f59516c0e39f21c617",
       "size": 28125417
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "9cd668d93560448663b80d04d6a97c28d0297864eac4e9746161be8907cd533b",
+      "sha256": "dfb427b39cdf5cdad458684c0765df9050c5e7791d30e1cd7a9d348a6a4700cb",
       "size": 4780,
       "apply": "last"
     }
