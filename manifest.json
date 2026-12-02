@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.547",
-  "published": "2026-12-02T19:16:46Z",
-  "gitRev": "23df2d23cd36651f108667048d10f04af1e884b2",
+  "version": "2.103.548",
+  "published": "2026-12-02T20:46:12Z",
+  "gitRev": "4b7a37ce5743aaa20ea68effc1b95b87bed6b5a1",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.548",
+      "t": "Free Inventory: Trash storage for items no area takes"
+    },
     {
       "v": "2.103.547",
       "t": "Storage index: record items carried by characters"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.529",
       "t": "Show the mine level on the minimap"
-    },
-    {
-      "v": "2.103.528",
-      "t": "Fix Black Pepper icon and count Trombone Chantrelle block as a mushroom"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "27cefdac0b99d553f30e7b0d2fa8878e8c9ce58bb707b7cb2a0574b3095f5b19",
-      "size": 90538881
+      "sha256": "d401e5b2c239fec36470afdf8fcc981913d7caad82ef18c254804eadc41800d8",
+      "size": 90543619
     },
     {
       "path": "haven-config.properties",
@@ -341,8 +341,8 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "6541b0bd3db762c69ae2497fd9557eb9e441443915ab41f18310b4084e4e8e3e",
-      "size": 28125417
+      "sha256": "1d89a35f43030bd338eeb89e12bd25a64644e37e252c3f5e42f0faf775cbe9cb",
+      "size": 28126477
     },
     {
       "path": "nurgling-updater.jar",
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "6057c0f213b837658ad4190461cc0079f99045eb82031b96c8ccc8cd127a6e71",
+      "sha256": "087926d2fd4cf0087228b5725332483a56e49e23d9c622d9db49fb560a4a7ef0",
       "size": 4780,
       "apply": "last"
     }
