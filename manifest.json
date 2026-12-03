@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.551",
-  "published": "2026-12-02T22:58:38Z",
-  "gitRev": "324ebdd8ee307ecdbf60a8ff889cded01c6aaf2e",
+  "version": "2.103.552",
+  "published": "2026-12-03T03:17:58Z",
+  "gitRev": "6be445e4dab3f65b7036ea864c41d57e86cd9b91",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.552",
+      "t": "ChunkNav map: visualizer rework on the real minimap"
+    },
     {
       "v": "2.103.551",
       "t": "Storage: record inspected crafting station quality; Structures tab (schema 17)"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.533",
       "t": "Large chest: colour by fullness like wooden chests"
-    },
-    {
-      "v": "2.103.532",
-      "t": "Map: overlay other levels on the big map"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "d5203bf17cde6959b0fb4c80465070862be6c6f6d9083dc03313d2e54c7b2eac",
-      "size": 90592613
+      "sha256": "e9920863e612585ea76463597e6829982ee82465ffb6a7b29522b148c11840b2",
+      "size": 90681785
     },
     {
       "path": "haven-config.properties",
@@ -341,8 +341,8 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "cfd0f37c46da7815dbbc48e8e431a8c13cb993ff929663995c003c7b009f6500",
-      "size": 28126477
+      "sha256": "ab83e6576b179878479e30692383d85e3539f905d407417a6bf97ad4d1fca330",
+      "size": 28133822
     },
     {
       "path": "nurgling-updater.jar",
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "4d60d7177b75fbec34e23df1b466774930c26890994c681c9667bac9a2fe6672",
+      "sha256": "ff084dc1456edc4ebaf4f472c453f13ffa73828bd2d0cbfc80f5c78d3f1d24b9",
       "size": 4780,
       "apply": "last"
     }
