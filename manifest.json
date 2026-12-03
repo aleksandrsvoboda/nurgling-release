@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.554",
-  "published": "2026-12-03T16:35:59Z",
-  "gitRev": "dd5e8f852a08624ecd81598d517c9297de7c4ffb",
+  "version": "2.103.555",
+  "published": "2026-12-03T16:41:51Z",
+  "gitRev": "fbe71e00a0c60988091e667916dc3ee0941a449e",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.555",
+      "t": "Fix logout freeze: do not hold the UI lock while draining"
+    },
     {
       "v": "2.103.554",
       "t": "Stop Collect Dreams cleanly when there is no dreamcatcher area"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.536",
       "t": "Chest: tint the box and lid the same shade"
-    },
-    {
-      "v": "2.103.535",
-      "t": "Mining: mark glimmers in the vein on the map"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "3ca4edc2041569161a9421abb7df7fc68407a0719e06219eb438e7fe73733814",
-      "size": 90681859
+      "sha256": "08db434a6b20515c03933857e036d11044322a9339686ede5c18eb10e7267116",
+      "size": 90681815
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "e2a5c3ff4570eb134de6b5cf775f7d3fdb96fd5b60a74f56255f866206c46e4f",
+      "sha256": "efe4b76d162a0e94ddd8249bc2e22a72029ec66fad69a3f67fec4fa1a13dbbed",
       "size": 28133822
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "ea5cab7e00146591149ab4d9df402c31862b5d67f880048e960bb91d94d7a5d0",
+      "sha256": "8ec9ed30760723019ee59104f8aa47f82faf954ec9cc097e016394da94cdfde3",
       "size": 4780,
       "apply": "last"
     }
