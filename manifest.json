@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.553",
-  "published": "2026-12-03T04:59:31Z",
-  "gitRev": "db80824bd3e85d2413a4bba3c33164fe4635eb70",
+  "version": "2.103.554",
+  "published": "2026-12-03T16:35:59Z",
+  "gitRev": "dd5e8f852a08624ecd81598d517c9297de7c4ffb",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.554",
+      "t": "Stop Collect Dreams cleanly when there is no dreamcatcher area"
+    },
     {
       "v": "2.103.553",
       "t": "Match exact names in transfer/drop all same"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.535",
       "t": "Mining: mark glimmers in the vein on the map"
-    },
-    {
-      "v": "2.103.534",
-      "t": "Map: pop the big map out into its own window"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "6a5f4c872ebc66fd1c34edbe7bfd72a3be108023b4c564168d1d0bbd2f0ccc0b",
-      "size": 90681763
+      "sha256": "3ca4edc2041569161a9421abb7df7fc68407a0719e06219eb438e7fe73733814",
+      "size": 90681859
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "4378ffcd60318ca17c052094bdce4f06b0e4b939a4c15f1609599ac892824ff8",
+      "sha256": "e2a5c3ff4570eb134de6b5cf775f7d3fdb96fd5b60a74f56255f866206c46e4f",
       "size": 28133822
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "868421a4145ea0e4c09b31d91af6b1a0c5628955f0434e7e5d1ce2321121724f",
+      "sha256": "ea5cab7e00146591149ab4d9df402c31862b5d67f880048e960bb91d94d7a5d0",
       "size": 4780,
       "apply": "last"
     }
