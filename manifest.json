@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.559",
-  "published": "2026-12-03T21:30:42Z",
-  "gitRev": "d431a43c81ee2ab283a8a828d0819a4d51aba0ce",
+  "version": "2.103.560",
+  "published": "2026-12-03T22:06:42Z",
+  "gitRev": "8e3fabbb9b9df07fee1c54bfb3f8f3c322bbb893",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.560",
+      "t": "Leave TAA off in the Enhanced and Ultra presets"
+    },
     {
       "v": "2.103.559",
       "t": "Farmers: wait for harvest drops before the pickup and the seed drop-off"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.541",
       "t": "Steam Workshop: item id + don't crash without a change note"
-    },
-    {
-      "v": "2.103.540",
-      "t": "Steam Workshop item: Nurgling by imbecil"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "698af8157336938f40e80c063ad263f27b6f42760bfd08857e23741381e8a3c8",
-      "size": 90716622
+      "sha256": "01fa2270b1aea1374d7447b0c8dda1df755cc8e594dde00665d34bb0defa4c60",
+      "size": 90716624
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "1d73cdafa6a61a3c491166d7eb2b6da131678a2d203b4bd7adeb9c14f268a34f",
+      "sha256": "ad939e46594b15dd506e1fe28e5f6f1a3768adbc903192ffd8951677dd1d0a78",
       "size": 28133822
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "d515f3178eeed77ac7bca495b42839fd2949a5e652f6ff6f520f841a96d8f858",
+      "sha256": "c09ccbbaec3768dced37be54db1969306588f10647bd2f0c6f28729f425e85ec",
       "size": 4780,
       "apply": "last"
     }
