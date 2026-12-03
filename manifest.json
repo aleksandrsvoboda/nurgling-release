@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.552",
-  "published": "2026-12-03T03:17:58Z",
-  "gitRev": "6be445e4dab3f65b7036ea864c41d57e86cd9b91",
+  "version": "2.103.553",
+  "published": "2026-12-03T04:59:31Z",
+  "gitRev": "db80824bd3e85d2413a4bba3c33164fe4635eb70",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.553",
+      "t": "Match exact names in transfer/drop all same"
+    },
     {
       "v": "2.103.552",
       "t": "ChunkNav map: visualizer rework on the real minimap"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.534",
       "t": "Map: pop the big map out into its own window"
-    },
-    {
-      "v": "2.103.533",
-      "t": "Large chest: colour by fullness like wooden chests"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "e9920863e612585ea76463597e6829982ee82465ffb6a7b29522b148c11840b2",
-      "size": 90681785
+      "sha256": "6a5f4c872ebc66fd1c34edbe7bfd72a3be108023b4c564168d1d0bbd2f0ccc0b",
+      "size": 90681763
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "ab83e6576b179878479e30692383d85e3539f905d407417a6bf97ad4d1fca330",
+      "sha256": "4378ffcd60318ca17c052094bdce4f06b0e4b939a4c15f1609599ac892824ff8",
       "size": 28133822
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "ff084dc1456edc4ebaf4f472c453f13ffa73828bd2d0cbfc80f5c78d3f1d24b9",
+      "sha256": "868421a4145ea0e4c09b31d91af6b1a0c5628955f0434e7e5d1ce2321121724f",
       "size": 4780,
       "apply": "last"
     }
