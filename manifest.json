@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.555",
-  "published": "2026-12-03T16:41:51Z",
-  "gitRev": "fbe71e00a0c60988091e667916dc3ee0941a449e",
+  "version": "2.103.556",
+  "published": "2026-12-03T18:51:44Z",
+  "gitRev": "6c7f8505f9129fd8409b14239195bbb94a0fea8b",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.556",
+      "t": "Show stored item icons above containers"
+    },
     {
       "v": "2.103.555",
       "t": "Fix logout freeze: do not hold the UI lock while draining"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.537",
       "t": "Terrain search: Leaf Ore and Direvein highlighted each other"
-    },
-    {
-      "v": "2.103.536",
-      "t": "Chest: tint the box and lid the same shade"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "08db434a6b20515c03933857e036d11044322a9339686ede5c18eb10e7267116",
-      "size": 90681815
+      "sha256": "5a5210a61854529589c0cd4feeb784d44550aed8fe72954a87db2ee8d6aa86a1",
+      "size": 90699224
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "efe4b76d162a0e94ddd8249bc2e22a72029ec66fad69a3f67fec4fa1a13dbbed",
+      "sha256": "60357d295cc183c6041271799d93aa7225ac7303f7a24425d27e9a0e0d12cef2",
       "size": 28133822
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "8ec9ed30760723019ee59104f8aa47f82faf954ec9cc097e016394da94cdfde3",
+      "sha256": "5a73e7521073401131887cc96ee62eb913a849e967cb61a9255a3e972490058c",
       "size": 4780,
       "apply": "last"
     }
