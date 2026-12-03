@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.557",
-  "published": "2026-12-03T19:05:10Z",
-  "gitRev": "d102630208dda71a834816b1e82cc3208f6c71eb",
+  "version": "2.103.558",
+  "published": "2026-12-03T19:54:02Z",
+  "gitRev": "379c00af42e1a2fcd071a276288c2ec6408e9edc",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.558",
+      "t": "Learn what stockpiles hold by watching items go in and out"
+    },
     {
       "v": "2.103.557",
       "t": "Add a hotkey for the stored item icons toggle"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.539",
       "t": "Make window and wounds: show what you carry and what is stored"
-    },
-    {
-      "v": "2.103.538",
-      "t": "Cheese racks: count down by the clock, keep tray times across restarts"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "79305c6a74a6917dfd364c6096de71071ab6657a5234cb83077817c95432dbc1",
-      "size": 90699816
+      "sha256": "8d72464a6deee693b42c04c1d63b338e6418e4bc54cde44851c3e33d01cc50fb",
+      "size": 90712269
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "3aea35496e92e0ca5e41626a1dca704ab6eaf83d84bb738a182a7869d284e8bb",
+      "sha256": "d5ad79c0e8b22ac128e4b9a98846c04a8e0a0c7072b3d4d08bf2b564a421e250",
       "size": 28133822
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "6b7c1aac51095b419ecb34aebfbe125be1236a58915435e65b7720b149fbb51b",
+      "sha256": "679bdbc4367e1747d8b4e47cf99314bb67017ed5bfc8789b9a43bea3ed8bf114",
       "size": 4780,
       "apply": "last"
     }
