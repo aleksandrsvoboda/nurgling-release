@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.556",
-  "published": "2026-12-03T18:51:44Z",
-  "gitRev": "6c7f8505f9129fd8409b14239195bbb94a0fea8b",
+  "version": "2.103.557",
+  "published": "2026-12-03T19:05:10Z",
+  "gitRev": "d102630208dda71a834816b1e82cc3208f6c71eb",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.557",
+      "t": "Add a hotkey for the stored item icons toggle"
+    },
     {
       "v": "2.103.556",
       "t": "Show stored item icons above containers"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.538",
       "t": "Cheese racks: count down by the clock, keep tray times across restarts"
-    },
-    {
-      "v": "2.103.537",
-      "t": "Terrain search: Leaf Ore and Direvein highlighted each other"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "5a5210a61854529589c0cd4feeb784d44550aed8fe72954a87db2ee8d6aa86a1",
-      "size": 90699224
+      "sha256": "79305c6a74a6917dfd364c6096de71071ab6657a5234cb83077817c95432dbc1",
+      "size": 90699816
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "60357d295cc183c6041271799d93aa7225ac7303f7a24425d27e9a0e0d12cef2",
+      "sha256": "3aea35496e92e0ca5e41626a1dca704ab6eaf83d84bb738a182a7869d284e8bb",
       "size": 28133822
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "5a73e7521073401131887cc96ee62eb913a849e967cb61a9255a3e972490058c",
+      "sha256": "6b7c1aac51095b419ecb34aebfbe125be1236a58915435e65b7720b149fbb51b",
       "size": 4780,
       "apply": "last"
     }
