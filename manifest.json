@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.558",
-  "published": "2026-12-03T19:54:02Z",
-  "gitRev": "379c00af42e1a2fcd071a276288c2ec6408e9edc",
+  "version": "2.103.559",
+  "published": "2026-12-03T21:30:42Z",
+  "gitRev": "d431a43c81ee2ab283a8a828d0819a4d51aba0ce",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.559",
+      "t": "Farmers: wait for harvest drops before the pickup and the seed drop-off"
+    },
     {
       "v": "2.103.558",
       "t": "Learn what stockpiles hold by watching items go in and out"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.540",
       "t": "Steam Workshop item: Nurgling by imbecil"
-    },
-    {
-      "v": "2.103.539",
-      "t": "Make window and wounds: show what you carry and what is stored"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "8d72464a6deee693b42c04c1d63b338e6418e4bc54cde44851c3e33d01cc50fb",
-      "size": 90712269
+      "sha256": "698af8157336938f40e80c063ad263f27b6f42760bfd08857e23741381e8a3c8",
+      "size": 90716622
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "d5ad79c0e8b22ac128e4b9a98846c04a8e0a0c7072b3d4d08bf2b564a421e250",
+      "sha256": "1d73cdafa6a61a3c491166d7eb2b6da131678a2d203b4bd7adeb9c14f268a34f",
       "size": 28133822
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "679bdbc4367e1747d8b4e47cf99314bb67017ed5bfc8789b9a43bea3ed8bf114",
+      "sha256": "d515f3178eeed77ac7bca495b42839fd2949a5e652f6ff6f520f841a96d8f858",
       "size": 4780,
       "apply": "last"
     }
