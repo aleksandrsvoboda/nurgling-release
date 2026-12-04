@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.561",
-  "published": "2026-12-04T19:02:00Z",
-  "gitRev": "23d11a7ccb95304ebfa4a947e323b299f76f2aa3",
+  "version": "2.103.562",
+  "published": "2026-12-04T19:19:13Z",
+  "gitRev": "df8efaea8e4f51f71828be578a3a230039d70dd9",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.562",
+      "t": "Add Shoot Target: one-press shot at the current combat target"
+    },
     {
       "v": "2.103.561",
       "t": "Show the arrow count on equipped bows and on quivers"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.543",
       "t": "What's new: show pull request titles instead of merge lines"
-    },
-    {
-      "v": "2.103.542",
-      "t": "Steam login: ship steamworks + Nurgling login screen in Steam mode"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "c7427f5aaf82db23316487b5676ac382a75bbe2bb722be8566250163671414c9",
-      "size": 90722336
+      "sha256": "f9228988625ad6c6750fb9c0e9f5e58013149ad35fb012a8c7263331c22bb8aa",
+      "size": 90725617
     },
     {
       "path": "haven-config.properties",
@@ -341,8 +341,8 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "b3a2e9e5229638831ded9f8b0b4a585a13476575a3e2e05a3cb39904e2b29a65",
-      "size": 28133822
+      "sha256": "8bd8fab499c175255fbc934e0f81f8a4a95aad9dc7ef4be31748fc9ba0d3412f",
+      "size": 28138090
     },
     {
       "path": "nurgling-updater.jar",
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "a9220c08fbd0f7859e22dea69ef309f2e33ac75cd9278c3809fd320b0c8b7a0f",
+      "sha256": "cedba6bc26c16ebcca8a61a59665556a1f875e3c17e8c5b320989f9c5efc890f",
       "size": 4780,
       "apply": "last"
     }
