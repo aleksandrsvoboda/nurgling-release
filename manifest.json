@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.560",
-  "published": "2026-12-03T22:06:42Z",
-  "gitRev": "8e3fabbb9b9df07fee1c54bfb3f8f3c322bbb893",
+  "version": "2.103.561",
+  "published": "2026-12-04T19:02:00Z",
+  "gitRev": "23d11a7ccb95304ebfa4a947e323b299f76f2aa3",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.561",
+      "t": "Show the arrow count on equipped bows and on quivers"
+    },
     {
       "v": "2.103.560",
       "t": "Leave TAA off in the Enhanced and Ultra presets"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.542",
       "t": "Steam login: ship steamworks + Nurgling login screen in Steam mode"
-    },
-    {
-      "v": "2.103.541",
-      "t": "Steam Workshop: item id + don't crash without a change note"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "01fa2270b1aea1374d7447b0c8dda1df755cc8e594dde00665d34bb0defa4c60",
-      "size": 90716624
+      "sha256": "c7427f5aaf82db23316487b5676ac382a75bbe2bb722be8566250163671414c9",
+      "size": 90722336
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "ad939e46594b15dd506e1fe28e5f6f1a3768adbc903192ffd8951677dd1d0a78",
+      "sha256": "b3a2e9e5229638831ded9f8b0b4a585a13476575a3e2e05a3cb39904e2b29a65",
       "size": 28133822
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "c09ccbbaec3768dced37be54db1969306588f10647bd2f0c6f28729f425e85ec",
+      "sha256": "a9220c08fbd0f7859e22dea69ef309f2e33ac75cd9278c3809fd320b0c8b7a0f",
       "size": 4780,
       "apply": "last"
     }
