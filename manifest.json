@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.562",
-  "published": "2026-12-04T19:19:13Z",
-  "gitRev": "df8efaea8e4f51f71828be578a3a230039d70dd9",
+  "version": "2.103.563",
+  "published": "2026-12-05T04:06:35Z",
+  "gitRev": "d9dd9811d8ddc1cce5615c7ab1a0e701754f638f",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.563",
+      "t": "Add an HP bar over creatures in a fight"
+    },
     {
       "v": "2.103.562",
       "t": "Add Shoot Target: one-press shot at the current combat target"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.544",
       "t": "Steam Workshop preview: new art"
-    },
-    {
-      "v": "2.103.543",
-      "t": "What's new: show pull request titles instead of merge lines"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "f9228988625ad6c6750fb9c0e9f5e58013149ad35fb012a8c7263331c22bb8aa",
-      "size": 90725617
+      "sha256": "0b4278d11318615ecae44deb589eab1e751f1a4481caaa337d4c2f57d9fc84d8",
+      "size": 90733230
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "8bd8fab499c175255fbc934e0f81f8a4a95aad9dc7ef4be31748fc9ba0d3412f",
+      "sha256": "1fab2240d05ef5dd3094180fd9c60dc58595942cc9671019d2cd611dbfcb5192",
       "size": 28138090
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "cedba6bc26c16ebcca8a61a59665556a1f875e3c17e8c5b320989f9c5efc890f",
+      "sha256": "fd487201b4a4c886be7e7b2e81162aa2e6c16f92726033e5392efc743b71930f",
       "size": 4780,
       "apply": "last"
     }
