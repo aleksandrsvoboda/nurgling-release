@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.563",
-  "published": "2026-12-05T04:06:35Z",
-  "gitRev": "d9dd9811d8ddc1cce5615c7ab1a0e701754f638f",
+  "version": "2.103.564",
+  "published": "2026-12-05T06:09:59Z",
+  "gitRev": "d851c073f3514ea164014f8d64e20af232d95196",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.564",
+      "t": "Localized resources: quality and refill timers from inspect and collect"
+    },
     {
       "v": "2.103.563",
       "t": "Add an HP bar over creatures in a fight"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.545",
       "t": "Quest status on quest giver map markers"
-    },
-    {
-      "v": "2.103.544",
-      "t": "Steam Workshop preview: new art"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "0b4278d11318615ecae44deb589eab1e751f1a4481caaa337d4c2f57d9fc84d8",
-      "size": 90733230
+      "sha256": "ed3c18f08d658ae82d157a844b9f6f4416618af2f1d35997ef4ae89dcb66a252",
+      "size": 90753719
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "1fab2240d05ef5dd3094180fd9c60dc58595942cc9671019d2cd611dbfcb5192",
+      "sha256": "db5526702422351121b0dbd0bc8a1b818708b3d4ee136a8ee532d8a2f1a06c77",
       "size": 28138090
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "fd487201b4a4c886be7e7b2e81162aa2e6c16f92726033e5392efc743b71930f",
+      "sha256": "3b0de9b5a496cb5d8d8125b6b4c79fd537ec3384b9a6175a6e71a0ed152f7802",
       "size": 4780,
       "apply": "last"
     }
