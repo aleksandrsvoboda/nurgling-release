@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.565",
-  "published": "2026-12-07T20:48:45Z",
-  "gitRev": "808a91368bc8a42ef3714fcbc7b68b52afa21f00",
+  "version": "2.103.566",
+  "published": "2026-12-07T22:05:10Z",
+  "gitRev": "202b872da076b24635113379782b91efdbc6b074",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.566",
+      "t": "Pathfinder: fast path search beside the classic one, same paths"
+    },
     {
       "v": "2.103.565",
       "t": "Navigation map: a new, self-learning map beside the classic ChunkNav map"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.547",
       "t": "Storage index: record items carried by characters"
-    },
-    {
-      "v": "2.103.546",
-      "t": "Walls and fences in the Base planner and Blueprint Builder; planner save fixes; Destroyer fixes"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "c40c76c65b03c882e02864928f5b761ee175f66dc30fbd90bde559fb9609503c",
-      "size": 90816896
+      "sha256": "9ae270a5b839f260f4d9c9811a615244d26cb71153317aea645b28eef0d84ec6",
+      "size": 90851963
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "e4969278bbeb1190534e48c27965108e34a390c17b4a2bb362ecc2b4e1d0120b",
+      "sha256": "c7342ffbd1e3c3de95ff12c40df78344240c8b830157541fd272d33df8ea4110",
       "size": 28138090
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "65060304cc341822cfdcd9c974002354d7ee423247012ca6530d19d8b50d71b8",
+      "sha256": "d64b33728d8933e77d95015bcd65823ef67b645afcbe009cf240ace73beeefed",
       "size": 4780,
       "apply": "last"
     }
