@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.564",
-  "published": "2026-12-05T06:09:59Z",
-  "gitRev": "d851c073f3514ea164014f8d64e20af232d95196",
+  "version": "2.103.565",
+  "published": "2026-12-07T20:48:45Z",
+  "gitRev": "808a91368bc8a42ef3714fcbc7b68b52afa21f00",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.565",
+      "t": "Navigation map: a new, self-learning map beside the classic ChunkNav map"
+    },
     {
       "v": "2.103.564",
       "t": "Localized resources: quality and refill timers from inspect and collect"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.546",
       "t": "Walls and fences in the Base planner and Blueprint Builder; planner save fixes; Destroyer fixes"
-    },
-    {
-      "v": "2.103.545",
-      "t": "Quest status on quest giver map markers"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "ed3c18f08d658ae82d157a844b9f6f4416618af2f1d35997ef4ae89dcb66a252",
-      "size": 90753719
+      "sha256": "c40c76c65b03c882e02864928f5b761ee175f66dc30fbd90bde559fb9609503c",
+      "size": 90816896
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "db5526702422351121b0dbd0bc8a1b818708b3d4ee136a8ee532d8a2f1a06c77",
+      "sha256": "e4969278bbeb1190534e48c27965108e34a390c17b4a2bb362ecc2b4e1d0120b",
       "size": 28138090
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "3b0de9b5a496cb5d8d8125b6b4c79fd537ec3384b9a6175a6e71a0ed152f7802",
+      "sha256": "65060304cc341822cfdcd9c974002354d7ee423247012ca6530d19d8b50d71b8",
       "size": 4780,
       "apply": "last"
     }
