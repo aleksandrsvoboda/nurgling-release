@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.566",
-  "published": "2026-12-07T22:05:10Z",
-  "gitRev": "202b872da076b24635113379782b91efdbc6b074",
+  "version": "2.103.567",
+  "published": "2026-12-08T23:37:40Z",
+  "gitRev": "67c562bbaf73fd31caa2e5679288f86648fe93d4",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.567",
+      "t": "Kept items: Alt+click marks inventory items bots leave alone"
+    },
     {
       "v": "2.103.566",
       "t": "Pathfinder: fast path search beside the classic one, same paths"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.548",
       "t": "Free Inventory: Trash storage for items no area takes"
-    },
-    {
-      "v": "2.103.547",
-      "t": "Storage index: record items carried by characters"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "9ae270a5b839f260f4d9c9811a615244d26cb71153317aea645b28eef0d84ec6",
-      "size": 90851963
+      "sha256": "7349050faac143f90c6a55713578ad9752bd32826e45c974ded4fdac409a6c9b",
+      "size": 90860577
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "c7342ffbd1e3c3de95ff12c40df78344240c8b830157541fd272d33df8ea4110",
+      "sha256": "8cdd32e11d0336bb921b0f92decd085c97706cb991c0f0fd2284900f215062db",
       "size": 28138090
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "d64b33728d8933e77d95015bcd65823ef67b645afcbe009cf240ace73beeefed",
+      "sha256": "606614e96c2cfd686bcfb5fb85e3c45299a11d27d4a45306145a151e623a52dd",
       "size": 4780,
       "apply": "last"
     }
