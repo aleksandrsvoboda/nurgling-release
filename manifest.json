@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.568",
-  "published": "2026-12-09T14:16:07Z",
-  "gitRev": "6aa15084fb50051b6f659f8dcb09840e56c9e7d2",
+  "version": "2.103.569",
+  "published": "2026-12-09T15:22:03Z",
+  "gitRev": "bf13fc78884e557ca1814fdf54579554607b5550",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.569",
+      "t": "Scheduled runs: the run state file says where the bot was"
+    },
     {
       "v": "2.103.568",
       "t": "Skip full-overlay containers only for items that cannot stack"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.550",
       "t": "Storage: record the best quality ever seen per item (schema 16)"
-    },
-    {
-      "v": "2.103.549",
-      "t": "Storage: Tools category; saved layouts get tabs for new categories"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "8d2024f4f70c5073705c3b60fd305a9e7921d4591590284646f6f8697796faf9",
-      "size": 90861617
+      "sha256": "c7ddad206f63042117dc48a36febd766fbf8335a17ef9ae0bb82d9126ef29abd",
+      "size": 90862302
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "0986a452b5d2dacc02db18bd7f3cd4fe3a69020e635cde03a5b6bcc654a27923",
+      "sha256": "7ab38af62ee8824e2768efd3c6eca19dd07aac5bc29ea3c9231371594595f3ee",
       "size": 28138090
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "f55c1815a88eeb06dcaa684bf6e6e883ea62f314b706371bf3f2e20ddfe2ebbb",
+      "sha256": "ff723879f7ddca92e717e4019bae38371d9a17f4b771b2c7cfceef33ebe862a2",
       "size": 4780,
       "apply": "last"
     }
