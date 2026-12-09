@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.569",
-  "published": "2026-12-09T15:22:03Z",
-  "gitRev": "bf13fc78884e557ca1814fdf54579554607b5550",
+  "version": "2.103.570",
+  "published": "2026-12-09T16:07:25Z",
+  "gitRev": "25bbb7bc9a1492b6a67bc7ac219af56233a301bd",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.570",
+      "t": "Release: server-readme.txt and server-readme.ru.txt in the game folder"
+    },
     {
       "v": "2.103.569",
       "t": "Scheduled runs: the run state file says where the bot was"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.551",
       "t": "Storage: record inspected crafting station quality; Structures tab (schema 17)"
-    },
-    {
-      "v": "2.103.550",
-      "t": "Storage: record the best quality ever seen per item (schema 16)"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "c7ddad206f63042117dc48a36febd766fbf8335a17ef9ae0bb82d9126ef29abd",
-      "size": 90862302
+      "sha256": "4df01cd3b413e83a56bbb7565634f413a682ba09d418c0fc3b5970f41fbae887",
+      "size": 90862301
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "7ab38af62ee8824e2768efd3c6eca19dd07aac5bc29ea3c9231371594595f3ee",
+      "sha256": "a87e46abaf50ef6169519e6e85b96b201e117b16b201d7c9989bdad2365cb1ce",
       "size": 28138090
     },
     {
@@ -390,6 +390,16 @@
       "path": "run_updater_stable.bat",
       "sha256": "34bb73924b684f3a34b355cf98743542b3403472a10e617e8578ea5440f5ddad",
       "size": 307
+    },
+    {
+      "path": "server-readme.ru.txt",
+      "sha256": "bbee6a401a7de4cfcbcd78622d888a1c0a12cbc4a8c0a93412ac4d0611a0bc50",
+      "size": 3282
+    },
+    {
+      "path": "server-readme.txt",
+      "sha256": "2acff26d47ee0eeb14435a31da803f39830426b97f99fb775bbcb20114345185",
+      "size": 2179
     },
     {
       "path": "sqlite-jdbc-3.49.1.0.jar",
@@ -450,8 +460,8 @@
     },
     {
       "path": "ver",
-      "sha256": "ff723879f7ddca92e717e4019bae38371d9a17f4b771b2c7cfceef33ebe862a2",
-      "size": 4780,
+      "sha256": "d843e20c965a4228f1518b22540a3255a141fa4f7cf6877693fcce2db2b208f9",
+      "size": 4949,
       "apply": "last"
     }
   ],
@@ -459,32 +469,32 @@
   "apps": {
     "scheduler": {
       "name": "HnH Scheduler",
-      "version": "1.6.5",
+      "version": "1.7.0",
       "repo": "aleksandrsvoboda/hnh-scheduler",
       "platforms": {
         "windows-x64": {
           "kind": "nsis",
-          "url": "https://github.com/aleksandrsvoboda/hnh-scheduler/releases/download/v1.6.5/HnH.Scheduler.Setup.exe",
-          "sha256": "1640cce1a7c9d1040156ad2d97b5cc63aab65e21e896a43ffeaea4506af6100d",
-          "size": 74097924
+          "url": "https://github.com/aleksandrsvoboda/hnh-scheduler/releases/download/v1.7.0/HnH.Scheduler.Setup.exe",
+          "sha256": "9d192f0b0c454da7bb712ff016e87e24f97bc7f7ce7ba98a6442432ef2f99baf",
+          "size": 74113314
         },
         "macos-x64": {
           "kind": "dmg",
-          "url": "https://github.com/aleksandrsvoboda/hnh-scheduler/releases/download/v1.6.5/HnH.Scheduler.dmg",
-          "sha256": "20bd3b63debc4b24d239e0ea1d76fe252d977ab85a3836a68df52dc5c6566636",
-          "size": 99406668
+          "url": "https://github.com/aleksandrsvoboda/hnh-scheduler/releases/download/v1.7.0/HnH.Scheduler.dmg",
+          "sha256": "4aa1aeefdb8d97f0e07195d02b6689583d32c2fec0bdf67d7eaf397f8240d35c",
+          "size": 99372822
         },
         "macos-arm64": {
           "kind": "dmg",
-          "url": "https://github.com/aleksandrsvoboda/hnh-scheduler/releases/download/v1.6.5/HnH.Scheduler.dmg",
-          "sha256": "20bd3b63debc4b24d239e0ea1d76fe252d977ab85a3836a68df52dc5c6566636",
-          "size": 99406668
+          "url": "https://github.com/aleksandrsvoboda/hnh-scheduler/releases/download/v1.7.0/HnH.Scheduler.dmg",
+          "sha256": "4aa1aeefdb8d97f0e07195d02b6689583d32c2fec0bdf67d7eaf397f8240d35c",
+          "size": 99372822
         },
         "linux-x64": {
           "kind": "appimage",
-          "url": "https://github.com/aleksandrsvoboda/hnh-scheduler/releases/download/v1.6.5/hnh-scheduler_1.6.5_x86_64.AppImage",
-          "sha256": "7f3c9926d3f8e9900892a077e9a47d41fe6db2f5537096476944af28ac06073a",
-          "size": 104081825
+          "url": "https://github.com/aleksandrsvoboda/hnh-scheduler/releases/download/v1.7.0/hnh-scheduler_1.7.0_x86_64.AppImage",
+          "sha256": "b02d997fe87e015f8a7e3d84ac426783ce045b1e38ba0faeea698330490c2a69",
+          "size": 104093801
         }
       }
     },
