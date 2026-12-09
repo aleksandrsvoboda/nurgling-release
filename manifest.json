@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.567",
-  "published": "2026-12-08T23:37:40Z",
-  "gitRev": "67c562bbaf73fd31caa2e5679288f86648fe93d4",
+  "version": "2.103.568",
+  "published": "2026-12-09T14:16:07Z",
+  "gitRev": "6aa15084fb50051b6f659f8dcb09840e56c9e7d2",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.568",
+      "t": "Skip full-overlay containers only for items that cannot stack"
+    },
     {
       "v": "2.103.567",
       "t": "Kept items: Alt+click marks inventory items bots leave alone"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.549",
       "t": "Storage: Tools category; saved layouts get tabs for new categories"
-    },
-    {
-      "v": "2.103.548",
-      "t": "Free Inventory: Trash storage for items no area takes"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "7349050faac143f90c6a55713578ad9752bd32826e45c974ded4fdac409a6c9b",
-      "size": 90860577
+      "sha256": "8d2024f4f70c5073705c3b60fd305a9e7921d4591590284646f6f8697796faf9",
+      "size": 90861617
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "8cdd32e11d0336bb921b0f92decd085c97706cb991c0f0fd2284900f215062db",
+      "sha256": "0986a452b5d2dacc02db18bd7f3cd4fe3a69020e635cde03a5b6bcc654a27923",
       "size": 28138090
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "path": "ver",
-      "sha256": "606614e96c2cfd686bcfb5fb85e3c45299a11d27d4a45306145a151e623a52dd",
+      "sha256": "f55c1815a88eeb06dcaa684bf6e6e883ea62f314b706371bf3f2e20ddfe2ebbb",
       "size": 4780,
       "apply": "last"
     }
