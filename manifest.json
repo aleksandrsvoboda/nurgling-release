@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.570",
-  "published": "2026-12-09T16:07:25Z",
+  "version": "2.103.571",
+  "published": "2026-12-09T17:11:33Z",
   "gitRev": "25bbb7bc9a1492b6a67bc7ac219af56233a301bd",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.571",
+      "t": "HnH Scheduler 1.7.1 in Apps: finds scenarios on Linux and macOS, Test saves first"
+    },
     {
       "v": "2.103.570",
       "t": "Release: server-readme.txt and server-readme.ru.txt in the game folder"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.552",
       "t": "ChunkNav map: visualizer rework on the real minimap"
-    },
-    {
-      "v": "2.103.551",
-      "t": "Storage: record inspected crafting station quality; Structures tab (schema 17)"
     }
   ],
   "launch": {
@@ -233,7 +233,7 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "4df01cd3b413e83a56bbb7565634f413a682ba09d418c0fc3b5970f41fbae887",
+      "sha256": "8ddf75039ab2f1a7b11824c81a0959f7a33152388b70a20a932965632f86fb25",
       "size": 90862301
     },
     {
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "a87e46abaf50ef6169519e6e85b96b201e117b16b201d7c9989bdad2365cb1ce",
+      "sha256": "a8b95ed6447af8e825173f4fcf0014a14f77a202fd91627136ca8be25c06554c",
       "size": 28138090
     },
     {
@@ -460,7 +460,7 @@
     },
     {
       "path": "ver",
-      "sha256": "d843e20c965a4228f1518b22540a3255a141fa4f7cf6877693fcce2db2b208f9",
+      "sha256": "f93bbfed46b5fa249ead2738a95a3df4ad6f5138bcc2a979de397ae6c114b6d0",
       "size": 4949,
       "apply": "last"
     }
@@ -469,32 +469,32 @@
   "apps": {
     "scheduler": {
       "name": "HnH Scheduler",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "repo": "aleksandrsvoboda/hnh-scheduler",
       "platforms": {
         "windows-x64": {
           "kind": "nsis",
-          "url": "https://github.com/aleksandrsvoboda/hnh-scheduler/releases/download/v1.7.0/HnH.Scheduler.Setup.exe",
-          "sha256": "9d192f0b0c454da7bb712ff016e87e24f97bc7f7ce7ba98a6442432ef2f99baf",
-          "size": 74113314
+          "url": "https://github.com/aleksandrsvoboda/hnh-scheduler/releases/download/v1.7.1/HnH.Scheduler.Setup.exe",
+          "sha256": "21e14f937cb5cabc9dc316682926f1ac6086c888300a0b100640c839562bb345",
+          "size": 74113581
         },
         "macos-x64": {
           "kind": "dmg",
-          "url": "https://github.com/aleksandrsvoboda/hnh-scheduler/releases/download/v1.7.0/HnH.Scheduler.dmg",
-          "sha256": "4aa1aeefdb8d97f0e07195d02b6689583d32c2fec0bdf67d7eaf397f8240d35c",
-          "size": 99372822
+          "url": "https://github.com/aleksandrsvoboda/hnh-scheduler/releases/download/v1.7.1/HnH.Scheduler.dmg",
+          "sha256": "f6c5686121539748b6d9959e283516d484b8435fed301b46d5ab366a4d19a6aa",
+          "size": 99415934
         },
         "macos-arm64": {
           "kind": "dmg",
-          "url": "https://github.com/aleksandrsvoboda/hnh-scheduler/releases/download/v1.7.0/HnH.Scheduler.dmg",
-          "sha256": "4aa1aeefdb8d97f0e07195d02b6689583d32c2fec0bdf67d7eaf397f8240d35c",
-          "size": 99372822
+          "url": "https://github.com/aleksandrsvoboda/hnh-scheduler/releases/download/v1.7.1/HnH.Scheduler.dmg",
+          "sha256": "f6c5686121539748b6d9959e283516d484b8435fed301b46d5ab366a4d19a6aa",
+          "size": 99415934
         },
         "linux-x64": {
           "kind": "appimage",
-          "url": "https://github.com/aleksandrsvoboda/hnh-scheduler/releases/download/v1.7.0/hnh-scheduler_1.7.0_x86_64.AppImage",
-          "sha256": "b02d997fe87e015f8a7e3d84ac426783ce045b1e38ba0faeea698330490c2a69",
-          "size": 104093801
+          "url": "https://github.com/aleksandrsvoboda/hnh-scheduler/releases/download/v1.7.1/hnh-scheduler_1.7.1_x86_64.AppImage",
+          "sha256": "33cbe79127ec2c65214193f36cc3aafc54dddc66502d9e4ccc648ca5617ede21",
+          "size": 104098062
         }
       }
     },
