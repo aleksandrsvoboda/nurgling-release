@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.572",
-  "published": "2026-12-09T17:45:27Z",
-  "gitRev": "25bbb7bc9a1492b6a67bc7ac219af56233a301bd",
+  "version": "2.103.573",
+  "published": "2026-12-09T19:01:03Z",
+  "gitRev": "b46afa0f2bebe5418c26e2ab4ca3d2c6d304ba03",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.573",
+      "t": "Headless runs: register the session, so database areas load"
+    },
     {
       "v": "2.103.572",
       "t": "HnH Scheduler 1.7.2 in Apps: Send to server also sends the SQLite database"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.554",
       "t": "Stop Collect Dreams cleanly when there is no dreamcatcher area"
-    },
-    {
-      "v": "2.103.553",
-      "t": "Match exact names in transfer/drop all same"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "ca5a8be278e20ad73dc34aacc3618bc1d3434550a5b47ac6724b2951e870936f",
-      "size": 90862301
+      "sha256": "b57ac08500fbbda6eee56ebe2ff27aecf0039eb3dc5504e15506f602b71a44fc",
+      "size": 90862738
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "99d87f578e8b05fe898ed8caec147f3b7f55d20f935b62377c5ab1e0c553f5f2",
+      "sha256": "9f0397467b20e98d828f6442ac9ef9da88a76aae3ad28e2cc12a93bb85d03c25",
       "size": 28138090
     },
     {
@@ -460,7 +460,7 @@
     },
     {
       "path": "ver",
-      "sha256": "a2e3c80c92b75fc42314be25c8d47007770dd55cbfdb8bde58d09bb28429ac04",
+      "sha256": "090842e3fda15851b08da7b3d4fcc5a0d03d939b22fa676222683e9f36251d53",
       "size": 4949,
       "apply": "last"
     }
