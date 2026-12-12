@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.573",
-  "published": "2026-12-09T19:01:03Z",
-  "gitRev": "b46afa0f2bebe5418c26e2ab4ca3d2c6d304ba03",
+  "version": "2.103.574",
+  "published": "2026-12-12T21:56:49Z",
+  "gitRev": "a690246e707b8242de3d653686899587c82dba75",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.574",
+      "t": "Forging: retry the Wrought Iron craft instead of waiting forever"
+    },
     {
       "v": "2.103.573",
       "t": "Headless runs: register the session, so database areas load"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.555",
       "t": "Fix logout freeze: do not hold the UI lock while draining"
-    },
-    {
-      "v": "2.103.554",
-      "t": "Stop Collect Dreams cleanly when there is no dreamcatcher area"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "b57ac08500fbbda6eee56ebe2ff27aecf0039eb3dc5504e15506f602b71a44fc",
-      "size": 90862738
+      "sha256": "06df51eba3563f1ffb2fc9434be8830bbb51a1e129e875b43f6f835b8f8d8707",
+      "size": 90864745
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "9f0397467b20e98d828f6442ac9ef9da88a76aae3ad28e2cc12a93bb85d03c25",
+      "sha256": "9fb7634ab93f89232b2deb4bf86fb1dc6cc422262b907f7b6238b87c7ac72fd8",
       "size": 28138090
     },
     {
@@ -460,7 +460,7 @@
     },
     {
       "path": "ver",
-      "sha256": "090842e3fda15851b08da7b3d4fcc5a0d03d939b22fa676222683e9f36251d53",
+      "sha256": "4fa25d3c14facb46e3df6da5fcee1268a2e25547f5d5403ded84bbf9bf61079f",
       "size": 4949,
       "apply": "last"
     }
