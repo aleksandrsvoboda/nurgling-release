@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.574",
-  "published": "2026-12-12T21:56:49Z",
-  "gitRev": "a690246e707b8242de3d653686899587c82dba75",
+  "version": "2.103.575",
+  "published": "2026-12-13T16:11:18Z",
+  "gitRev": "91bedf3a07455c7c165cf468c5a2b7c8566ca00c",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.575",
+      "t": "Go to area: search box above the area list"
+    },
     {
       "v": "2.103.574",
       "t": "Forging: retry the Wrought Iron craft instead of waiting forever"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.556",
       "t": "Show stored item icons above containers"
-    },
-    {
-      "v": "2.103.555",
-      "t": "Fix logout freeze: do not hold the UI lock while draining"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "06df51eba3563f1ffb2fc9434be8830bbb51a1e129e875b43f6f835b8f8d8707",
-      "size": 90864745
+      "sha256": "fba53f2a9c56db6e88518176eb9b3308a37b80135b07b253b3ae43def13ffd66",
+      "size": 90864454
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "9fb7634ab93f89232b2deb4bf86fb1dc6cc422262b907f7b6238b87c7ac72fd8",
+      "sha256": "d0674de46c157a80fdf2087916135221eb028020282e74435cdcf06f403c0ef0",
       "size": 28138090
     },
     {
@@ -460,7 +460,7 @@
     },
     {
       "path": "ver",
-      "sha256": "4fa25d3c14facb46e3df6da5fcee1268a2e25547f5d5403ded84bbf9bf61079f",
+      "sha256": "371abf3e83eead14ed00ad2415a74a79bb3669ffef94f72bb6cdc29c196697b2",
       "size": 4949,
       "apply": "last"
     }
