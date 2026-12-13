@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.575",
-  "published": "2026-12-13T16:11:18Z",
-  "gitRev": "91bedf3a07455c7c165cf468c5a2b7c8566ca00c",
+  "version": "2.103.576",
+  "published": "2026-12-13T16:59:09Z",
+  "gitRev": "3c7800382aa77ac8bab681bbf5371d1aa3412e03",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.576",
+      "t": "Quality farmers: optionally keep the scythe in the inventory"
+    },
     {
       "v": "2.103.575",
       "t": "Go to area: search box above the area list"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.557",
       "t": "Add a hotkey for the stored item icons toggle"
-    },
-    {
-      "v": "2.103.556",
-      "t": "Show stored item icons above containers"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "fba53f2a9c56db6e88518176eb9b3308a37b80135b07b253b3ae43def13ffd66",
-      "size": 90864454
+      "sha256": "899aabda36019c47203c712f065c2903a18d3bcf2bea38a5988086ac0968c1e8",
+      "size": 90872396
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "d0674de46c157a80fdf2087916135221eb028020282e74435cdcf06f403c0ef0",
+      "sha256": "0f0f0b82bb72aa384d09a86fe27f04ea32f65596286859f1e2212811d986510d",
       "size": 28138090
     },
     {
@@ -460,7 +460,7 @@
     },
     {
       "path": "ver",
-      "sha256": "371abf3e83eead14ed00ad2415a74a79bb3669ffef94f72bb6cdc29c196697b2",
+      "sha256": "4f812a2f73e2c80ac8a4f87d3564b69956c1017eb2d97af1fa5998e8a5d0cdd0",
       "size": 4949,
       "apply": "last"
     }
