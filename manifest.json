@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.576",
-  "published": "2026-12-13T16:59:09Z",
-  "gitRev": "3c7800382aa77ac8bab681bbf5371d1aa3412e03",
+  "version": "2.103.577",
+  "published": "2026-12-13T19:36:39Z",
+  "gitRev": "19c50e960717b720739e85ab43a2942c3a9a2da9",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.577",
+      "t": "Carrier window: pick what to carry with icon buttons"
+    },
     {
       "v": "2.103.576",
       "t": "Quality farmers: optionally keep the scythe in the inventory"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.558",
       "t": "Learn what stockpiles hold by watching items go in and out"
-    },
-    {
-      "v": "2.103.557",
-      "t": "Add a hotkey for the stored item icons toggle"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "899aabda36019c47203c712f065c2903a18d3bcf2bea38a5988086ac0968c1e8",
-      "size": 90872396
+      "sha256": "de9946d39c7baba8f261a5757767f591f7932c65c5360b38e4bda9166f63de3e",
+      "size": 90892883
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "0f0f0b82bb72aa384d09a86fe27f04ea32f65596286859f1e2212811d986510d",
+      "sha256": "72404e63f51eca376d588875d1692dac73086566c987d59f6690a1cb98d84fb1",
       "size": 28138090
     },
     {
@@ -460,7 +460,7 @@
     },
     {
       "path": "ver",
-      "sha256": "4f812a2f73e2c80ac8a4f87d3564b69956c1017eb2d97af1fa5998e8a5d0cdd0",
+      "sha256": "78e37e190292a4af89a87f5569d89091e422d0e6cdac4c138ef92dd7642b9fa5",
       "size": 4949,
       "apply": "last"
     }
