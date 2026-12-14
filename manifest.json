@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.577",
-  "published": "2026-12-13T19:36:39Z",
-  "gitRev": "19c50e960717b720739e85ab43a2942c3a9a2da9",
+  "version": "2.103.578",
+  "published": "2026-12-14T03:06:02Z",
+  "gitRev": "73c26fc07acb3d61a43a556ee9d04129854fd43d",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.578",
+      "t": "Carrier window: drop Chicken Coop and Rabbit Hutch buttons"
+    },
     {
       "v": "2.103.577",
       "t": "Carrier window: pick what to carry with icon buttons"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.559",
       "t": "Farmers: wait for harvest drops before the pickup and the seed drop-off"
-    },
-    {
-      "v": "2.103.558",
-      "t": "Learn what stockpiles hold by watching items go in and out"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "de9946d39c7baba8f261a5757767f591f7932c65c5360b38e4bda9166f63de3e",
-      "size": 90892883
+      "sha256": "ac87a320dca5c1ab2daef7b399dd4c35e8b61623e972d87c43b11e64fb5f9e72",
+      "size": 90892755
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "72404e63f51eca376d588875d1692dac73086566c987d59f6690a1cb98d84fb1",
+      "sha256": "4428eeddc7fce0a7ea7ff6c6f425d11303a7371e81226c2dcc54759a2b9febb3",
       "size": 28138090
     },
     {
@@ -460,7 +460,7 @@
     },
     {
       "path": "ver",
-      "sha256": "78e37e190292a4af89a87f5569d89091e422d0e6cdac4c138ef92dd7642b9fa5",
+      "sha256": "57e8f63cc951edf7ae9061b3d77acfb2564e9a2660edb42d03b274196084c970",
       "size": 4949,
       "apply": "last"
     }
