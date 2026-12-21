@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.578",
-  "published": "2026-12-14T03:06:02Z",
-  "gitRev": "73c26fc07acb3d61a43a556ee9d04129854fd43d",
+  "version": "2.103.579",
+  "published": "2026-12-21T16:54:44Z",
+  "gitRev": "48d93e5feddafe260f014db5f3821feaf778d17d",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.579",
+      "t": "Music bots: Bard, Band and Ear, with a note editor and a Play song step"
+    },
     {
       "v": "2.103.578",
       "t": "Carrier window: drop Chicken Coop and Rabbit Hutch buttons"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.560",
       "t": "Leave TAA off in the Enhanced and Ultra presets"
-    },
-    {
-      "v": "2.103.559",
-      "t": "Farmers: wait for harvest drops before the pickup and the seed drop-off"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "ac87a320dca5c1ab2daef7b399dd4c35e8b61623e972d87c43b11e64fb5f9e72",
-      "size": 90892755
+      "sha256": "bcbdb621d9739b7f4855da6ce4b233f3d2841619699d5f12268b006b73c67062",
+      "size": 90999312
     },
     {
       "path": "haven-config.properties",
@@ -341,8 +341,8 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "4428eeddc7fce0a7ea7ff6c6f425d11303a7371e81226c2dcc54759a2b9febb3",
-      "size": 28138090
+      "sha256": "aa5c3dfea6d19a0cbcc857607fadc0be870b82cb02352176105b964021bca834",
+      "size": 28154231
     },
     {
       "path": "nurgling-updater.jar",
@@ -460,7 +460,7 @@
     },
     {
       "path": "ver",
-      "sha256": "57e8f63cc951edf7ae9061b3d77acfb2564e9a2660edb42d03b274196084c970",
+      "sha256": "3e8b3fe7572d81dc9a0b9522944168bc9cb136ec792f571ea1d22a9570fcc17f",
       "size": 4949,
       "apply": "last"
     }
