@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.579",
-  "published": "2026-12-21T16:54:44Z",
-  "gitRev": "48d93e5feddafe260f014db5f3821feaf778d17d",
+  "version": "2.103.580",
+  "published": "2026-12-21T17:11:41Z",
+  "gitRev": "5cd085ac676a58465d4dc3b164d3c722404b7297",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.580",
+      "t": "Large fields: pick items up off the ground as the regular farmers do"
+    },
     {
       "v": "2.103.579",
       "t": "Music bots: Bard, Band and Ear, with a note editor and a Play song step"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.561",
       "t": "Show the arrow count on equipped bows and on quivers"
-    },
-    {
-      "v": "2.103.560",
-      "t": "Leave TAA off in the Enhanced and Ultra presets"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "bcbdb621d9739b7f4855da6ce4b233f3d2841619699d5f12268b006b73c67062",
-      "size": 90999312
+      "sha256": "464b375669219919233a590412f5bd0941604bf9a713a36a5daf9fa88dea8254",
+      "size": 90999325
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "aa5c3dfea6d19a0cbcc857607fadc0be870b82cb02352176105b964021bca834",
+      "sha256": "df8ab344ae75ac41409ce833e7c6e46b4a436492330b4d56ed102a294d4b48ef",
       "size": 28154231
     },
     {
@@ -460,7 +460,7 @@
     },
     {
       "path": "ver",
-      "sha256": "3e8b3fe7572d81dc9a0b9522944168bc9cb136ec792f571ea1d22a9570fcc17f",
+      "sha256": "c9152a7688f77485f5a168c567824db867db318bc908eb31db294f562fc669a7",
       "size": 4949,
       "apply": "last"
     }
