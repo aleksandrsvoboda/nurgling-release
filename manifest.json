@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "version": "2.103.581",
-  "published": "2026-12-21T18:03:13Z",
-  "gitRev": "099fbfe5a1e6006fc81f6298e64e26f5cf50dbfb",
+  "version": "2.103.582",
+  "published": "2026-12-22T16:38:11Z",
+  "gitRev": "fa840945f7bb83d213209c33c05d47b4bc96b6f6",
   "updater": "1.4.1",
   "minUpdater": "1.0.0",
   "notes": [
+    {
+      "v": "2.103.582",
+      "t": "Merge hafen/master: toolkit input events, cancellable login (174 commits)"
+    },
     {
       "v": "2.103.581",
       "t": "Finery forge: start no new batch when energy is low"
@@ -81,10 +85,6 @@
     {
       "v": "2.103.563",
       "t": "Add an HP bar over creatures in a fight"
-    },
-    {
-      "v": "2.103.562",
-      "t": "Add Shoot Target: one-press shot at the current combat target"
     }
   ],
   "launch": {
@@ -233,8 +233,8 @@
     },
     {
       "path": "hafen.jar",
-      "sha256": "bd552b5e81ce222344cbcb96620c56cf02d92f80fa1b05776aff638320f9b72e",
-      "size": 91001642
+      "sha256": "8d20c2254c1d69f29d593058560aa3dd1f4586bd137594a29b701533fa5235b7",
+      "size": 91038193
     },
     {
       "path": "haven-config.properties",
@@ -341,7 +341,7 @@
     },
     {
       "path": "nurgling-res.jar",
-      "sha256": "37a148977a8f75597d2161c8b5b737ff797b478f36df5d4438621f3778f197bc",
+      "sha256": "f01b29f957f17e14a7ec2dcce54f8e3f04f26f68f733b4ff5ac5f8b23c10db26",
       "size": 28154231
     },
     {
@@ -460,7 +460,7 @@
     },
     {
       "path": "ver",
-      "sha256": "6f1746be88de4746aa71f56477be4b6c52213461a12d62fbe99ee552872d21a5",
+      "sha256": "486b9d0621e6d91103b0f453632ec720d92145b2ef3226a7d02a81c8f3eb54a8",
       "size": 4949,
       "apply": "last"
     }
